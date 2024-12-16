@@ -6,7 +6,7 @@
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/12/15 02:35:11 by tchartre          #+#    #+#             */
-/*   Updated: 2024/12/15 03:07:35 by tchartre         ###   ########.fr       */
+/*   Updated: 2024/12/16 02:55:20 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ Fixed::Fixed(const int n) {
 	this->_value = n << _bits;
 }
 
-Fixed::Fixed(const float f){
+Fixed::Fixed(const float f) : _value(f) {
 	std::cout << "Float constructor called" << std::endl;
 	this->_value = roundf(f * (1 << _bits));
 }
